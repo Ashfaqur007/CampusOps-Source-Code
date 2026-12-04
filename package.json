@@ -1,0 +1,20 @@
+{
+  "name": "campus-ops",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Campus maintenance tracker and LabLedger equipment checkout",
+  "type": "module",
+  "engines": {
+    "node": ">=22.16"
+  },
+  "scripts": {
+    "dev": "node server/node.mjs",
+    "start": "node server/node.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "account": "node scripts/account.mjs",
+    "build:site": "node scripts/build-site.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
